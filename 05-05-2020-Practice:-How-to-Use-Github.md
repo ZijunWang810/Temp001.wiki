@@ -34,6 +34,6 @@ to fridge an elephant into a lock How:
 
 ![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
 
-<a id="Bottom" />
-
 <a href="#Top"> ->Jump to top<- </a>
+
+<a id="Bottom" />
