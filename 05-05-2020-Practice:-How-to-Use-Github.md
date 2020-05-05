@@ -1,4 +1,4 @@
-<a id="Bottom" />
+<a id="Top" />
 Welcome to the Temp001 wiki!
 
 <a href="#Bottom"> ->Jump to bottom<- </a>
