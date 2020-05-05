@@ -1,7 +1,7 @@
 <a id="Bottom" />
 Welcome to the Temp001 wiki!
 
-<a href="#Bottom"> ->Go to the bottom<- </a>
+<a href="#Bottom"> ->Jump to bottom<- </a>
 
 # Stop Russian Dolls!
 ## Stop Stop Russian Dolls!!
@@ -36,4 +36,4 @@ to fridge an elephant into a lock How:
 
 <a id="Bottom" />
 
-<a href="#Top"> ->Go to the top<- </a>
+<a href="#Top"> ->Jump to top<- </a>
