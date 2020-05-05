@@ -1,1 +1,1 @@
-Simple nothing can you get.
+Simply nothing can you get.
