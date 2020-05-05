@@ -1,4 +1,7 @@
 Welcome to the Temp001 wiki!
+
+<a href="#Bottom"> ->Go to the bottom<- </a>
+
 # Stop Russian Dolls!
 ## Stop Stop Russian Dolls!!
 ### Stop Stop Stop Russian Dolls!!!
@@ -16,5 +19,17 @@ to fridge an elephant into a lock How:
 * Lock the fridge.
 * Open the fridge.
 
-[This is a Link](Home)
-[This is another Russian Dolls](05 05 2020 Practice: How to Use Github)
+[This is an internal link](Home)
+
+[This is an external link](https://github.com/ZijunWang810/Temp001/wiki/05-05-2020-Practice%3A-How-to-Use-Github/_edit)
+
+| Animal | Position   |
+| :----- |:---------: |
+| cat    | bride      |
+| mouse  | bridesmaid |
+| rabbit | food       |
+    ..↑Tears, shot out from lips...
+
+![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
+
+<a id="Bottom" />
