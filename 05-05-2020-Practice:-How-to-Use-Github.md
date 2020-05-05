@@ -22,7 +22,7 @@ to fridge an elephant into a lock How:
 
 [This is an internal link](Home)
 
-[This is an external link](m2.codeforces.com/enter
+[This is an external link](https://vjudge.net/group
 )
 
 | Animal | Position   |
