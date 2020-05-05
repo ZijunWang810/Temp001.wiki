@@ -1,3 +1,4 @@
+<a id="Bottom" />
 Welcome to the Temp001 wiki!
 
 <a href="#Bottom"> ->Go to the bottom<- </a>
@@ -21,7 +22,8 @@ to fridge an elephant into a lock How:
 
 [This is an internal link](Home)
 
-[This is an external link](https://github.com/ZijunWang810/Temp001/wiki/05-05-2020-Practice%3A-How-to-Use-Github/_edit)
+[This is an external link](m2.codeforces.com/enter
+)
 
 | Animal | Position   |
 | :----- |:---------: |
@@ -33,3 +35,5 @@ to fridge an elephant into a lock How:
 ![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
 
 <a id="Bottom" />
+
+<a href="#Top"> ->Go to the top<- </a>
