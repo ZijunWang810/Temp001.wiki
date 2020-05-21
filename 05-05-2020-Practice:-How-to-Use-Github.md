@@ -37,3 +37,5 @@ to fridge an elephant into a lock How:
 <a href="#Top"> ->Jump to top<- </a>
 
 <a id="Bottom" />
+
+[We fairly recommend you to have a glance about another most popular modern JavaScript frameworks(as you metioned in Oeverview): Angular](https://github.com/bernardopnunes/SoftwareEngineeringSDUW/wiki/Angular)
